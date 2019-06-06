@@ -14,9 +14,17 @@ It is time to be united to share not just a love of our place of origin, but als
 
 
 ## What can we do - examples
-* Give Back - Give back to our younger brothers and sisters. It would truly be a feat, if they dont have to go through what the Alumnis' went through.
+* Give Back - Give back to our younger brothers and sisters. It would truly be a feat, if they dont have to go through the tough road and uncertainty what the Alumnis' went through. To mention a few, 
 
+* Develop Connections - Create a fertile opportunity to expand your professional connections. Imagine a Manager looking for hiring candidates may choose to reach out to this group first before approaching market. Likewise, this is a perfect place to look out for Internship, a new Job, and so on.
+
+* Stay Informed - Share information around latest trends, technologies, research, who is in the town and so on.
+
+* Expand your skills - Within this group, conduct regular workshops, webinars, professional job databases and career coaching.
 
 ## You are welcome
 
-* What is expected from a member
+We are starting with community building, where we get to know each other better, get familiar to, know their area of expertise and passion and talk about ours. From there, we are going to move on towards diverse tracks like - career coaching, webinars, discuss latest trends and so on. 
+
+## Stay Tuned 
+Stay tuned for the kick off. Dates will be published soon..
