@@ -2,7 +2,8 @@ Welcome fellow Alumni and Students of our beloved Assam University; and more spe
 
 
 # Heritage 
-We are a large and knowledge rich group of well trained professionals and students to be the best minds of the world. Unfortunately, this best and the brightest lack exposure to the market; both as students and professionals. As a student, enrolled in the University, the lack of exposure into the corporate world results in beginning of a blind journey, where we are merely armed with power of knowledge and passion to achieve something in this world. This huge group of smart, bright and knowledgeable brains of Assam University have achieved so much and conquered many battles in the career. What has not happened, is this wonderful, rich, passionate brains have not gathered together, to stay connected, united in unison as a formidable force to achieve something bigger. This group did not have a platform for this purpose.
+We are a large and knowledge rich group of well trained professionals and students to be the best minds of the world. This group had to fight uphill battles due to lack of exposure & connections to guide us build a career, or enhance ourselves. We have embarked a blind journey, where we are merely armed with power of knowledge and passion to achieve something in this world. This group did not have a platform to stay together, to stay connected, united in unison as a formidable force to achieve something bigger.
+
 
 # Our Goal
 
