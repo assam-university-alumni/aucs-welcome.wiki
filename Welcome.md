@@ -1,4 +1,4 @@
-Welcome fellow Alumni and Students of our beloved Assam University; and more specifically, the Computer Science department. The Assam University students and alumni family have been growing ever since the university was established, including the Computer Science Department. The first batch was out of the University in 2002; and since then 17 long years have passed and so many bright young students have come out of this confluence. It is time to be united to share not just a love of our place of origin, but also the values and passions that unite us in our drive to create a world of good. 
+Welcome fellow Alumni and Students of our beloved Assam University. The Assam University students and alumni family have been growing ever since the university was established, including the Computer Science Department and many other departments. The first batch was out of the University in 2002; and since then 17 long years have passed and so many bright young students have come out of this confluence. It is time to be united to share not just a love of our place of origin, but also the values and passions that unite us in our drive to create a world of good. 
 
 
 # Heritage 
@@ -7,7 +7,7 @@ We are a large and knowledge rich group of well trained professionals and studen
 
 # Our Goal
 
-Build this platform that has the capability of empowering not only the alumni but also the students and associates of Computer Science Department, Assam University for a brighter, resourceful and guided tomorrow. As a community, we can share knowledge, be it guiding the students, or career advice, or professional mentorship, or helping peers educate about upcoming technology trends. Use this forum for mutual benefit where everyone has a takeaway.
+Build this platform that has the capability of empowering not only the alumni but also the students and associates of Assam University for a brighter, resourceful and guided tomorrow. As a community, we can share knowledge, be it guiding the students, or career advice, or professional mentorship, or helping peers educate about upcoming technology trends. Use this forum for mutual benefit where everyone has a takeaway.
 
 
 # What can we do - examples
@@ -23,5 +23,6 @@ Build this platform that has the capability of empowering not only the alumni bu
 
 We are starting with community building, where we get to know each other better, get familiar to, know their area of expertise and passion and talk about ours. From there, we are going to move on towards diverse tracks like - career coaching, webinars, discuss latest trends and so on. 
 
-# Stay Tuned 
-Stay tuned for the kick off. Dates will be published soon..
+# Kick Off
+
+We are going to have a kick off scheduled on June 29th. Please refer to your slack channels for exact schedule
