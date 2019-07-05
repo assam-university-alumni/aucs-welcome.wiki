@@ -29,7 +29,13 @@ Questions to Cover
 * Currently running his own start-up (http://www.docally.com/#/)
 * Why am I here: Has high beliefs in Alumni support. Rich experience of strong Tezpur University Alumni. Here to help create a similar environment for AUS students.
 
-
+# Action Items
+1. Arindam to talk to Kishalay and connect with Krishanu to get support
+2. Arindam to talk to Dr. Bipul Shyam Purkayastha and seek departmental support 
+3. Sanjay to talk to contacts working in the varsity and seek support
+4. Manirup to work with Sanjay and Dr. Sanju Das to get student contacts
+5. Saurav suggested an alumni platform. Arindam to work with Saurav to explore the avenues.
+6. Utpal to create the pitch for students with Arindam
 
 
 
